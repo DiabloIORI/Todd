@@ -35,6 +35,12 @@ LANGUAGE ~Francais~	~French~
 	~Derats_Todd/Languages/English/Arcanum.tra~
 	~Derats_Todd/Languages/English/Up.tra~
 
+	LANGUAGE ~Simplified Chinese~	~schinese~
+	~Derats_Todd/Languages/schinese/Setup.tra~
+	~Derats_Todd/Languages/schinese/Morrowind.tra~
+	~Derats_Todd/Languages/schinese/Arcanum.tra~
+	~Derats_Todd/Languages/schinese/Up.tra~
+
 BEGIN @1
 REQUIRE_PREDICATE GAME_IS ~BGT TOB BGEE BG2EE EET IWDEE~ @0009
 
